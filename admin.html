@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a27">
+  <title>Tableau de bord Admin — CarRent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="dashboard-page">
+  <aside class="admin-sidebar"><a class="brand" href="index.html"><img class="brand-logo" src="assets/carrent-logo.png" alt="CarRent"></a><a class="admin-home-link" href="index.html">← Retour à l’accueil</a><div class="admin-side-label">GESTION</div><div class="admin-side-active"><span>▦</span> Tableau de bord</div><div class="admin-side-caption">Espace réservé aux administrateurs</div></aside>
+  <div class="dashboard-shell">
+    <header class="dashboard-topbar"><div class="admin-page-name"><span class="top-icon">▦</span><span>Tableau de bord Admin</span></div><div class="topbar-right"><span class="admin-badge">ADMIN</span><span id="admin-name">Admin</span><button id="admin-logout" class="logout-button">Déconnexion <span aria-hidden="true">↗</span></button></div></header>
+    <main class="admin-dashboard">
+      <div class="dashboard-heading"><div><span class="kicker dark-kicker">VUE D’ENSEMBLE</span><h1>Bonjour, <span id="welcome-admin">Admin</span></h1><p>Voici l’activité de votre service de location.</p></div><div><button class="approve-button" id="add-car-button" type="button">＋ Ajouter voiture</button> <span class="dashboard-date" id="dashboard-date"></span></div></div>
+      <section class="panel reservations-panel"><div class="panel-heading reservations-heading"><div><h2>Gestion des voitures</h2><p>Supprimez une voiture du catalogue.</p></div></div><div id="admin-car-list" class="admin-car-list"></div></section>
+      <div class="metrics-grid" id="metrics-grid" aria-live="polite">
+        <article class="metric-card"><span class="metric-icon blue-icon">▤</span><div><p>Total réservations</p><strong id="metric-reservations">—</strong><small id="metric-approved">— validées</small></div></article>
+        <article class="metric-card"><span class="metric-icon amber-icon">◷</span><div><p>À valider</p><strong id="metric-pending">—</strong><small>Demandes en attente</small></div></article>
+        <article class="metric-card"><span class="metric-icon purple-icon">🚘</span><div><p>Voitures au catalogue</p><strong id="metric-cars">—</strong><small>Dans le parc automobile</small></div></article>
+        <article class="metric-card"><span class="metric-icon green-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3.5 19v-1.5A4.5 4.5 0 0 1 8 13h2a4.5 4.5 0 0 1 4.5 4.5V19z"/><path d="M16 5.3a3 3 0 0 1 0 5.8M17 13a4 4 0 0 1 3.5 4v2"/></svg></span><div><p>Comptes clients</p><strong id="metric-clients">—</strong><small>Clients inscrits</small></div></article>
+      </div>
+      <section class="panel chart-panel"><div class="panel-heading"><div><h2>Évolution des réservations</h2><p>Nombre de demandes sur les 6 derniers mois</p></div><span class="chart-legend"><i></i> Réservations</span></div><div class="chart-wrap"><canvas id="reservations-chart" role="img" aria-label="Graphique des réservations par mois"></canvas><p id="chart-empty" class="chart-empty hidden">Aucune réservation pour le moment.</p></div></section>
+      <section class="panel reservations-panel"><div class="panel-heading reservations-heading"><div><h2>Réservations des clients</h2><p>Consultez les demandes et validez celles qui sont prêtes.</p></div><span class="table-count" id="reservation-count">0 demandes</span></div><div class="table-scroll"><table><thead><tr><th>CLIENT</th><th>VOITURE</th><th>DATES</th><th>TOTAL</th><th>STATUT</th><th>ACTION</th></tr></thead><tbody id="reservations-table"><tr><td colspan="6" class="table-loading">Chargement des réservations…</td></tr></tbody></table></div></section>
+      <a class="home-link" href="index.html">← Retour à l’accueil</a>
+    </main>
+  </div>
+  <div id="admin-page-message" class="page-message" role="status" aria-live="polite"></div>
+  <dialog id="edit-car-dialog" class="edit-car-dialog"><form id="edit-car-form"><button class="dialog-close" id="edit-car-close" type="button" aria-label="Fermer">×</button><h2>Modifier la voiture</h2><label for="edit-car-price">Prix par jour (MAD)</label><input id="edit-car-price" type="number" min="1" max="100000" required><fieldset><legend>Photo de la voiture</legend><label class="image-choice"><input type="radio" name="image-source" value="keep" checked> Conserver la photo actuelle</label><label class="image-choice"><input type="radio" name="image-source" value="internet"> Utiliser une image depuis Internet</label><input id="edit-car-url" type="url" placeholder="https://... ou identifiant Unsplash" disabled><label class="image-choice"><input type="radio" name="image-source" value="upload"> Importer une image depuis mon PC</label><input id="edit-car-file" type="file" accept="image/jpeg,image/png,image/webp" disabled><small>Formats JPG, PNG ou WebP, maximum 10 Mo.</small></fieldset><p id="edit-car-error" role="status"></p><div class="edit-car-actions"><button type="button" class="outline-button" id="edit-car-cancel">Annuler</button><button type="submit" class="approve-button">Enregistrer</button></div></form></dialog>
+  <script src="admin-dashboard.js"></script>
+</body>
+</html>

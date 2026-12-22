@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1420">
+  <meta name="description" content="CarRent — louez la voiture idéale, simplement et en toute confiance.">
+  <title>CarRent — Votre route commence ici</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="CarRent, accueil">
+      <img class="brand-logo" src="assets/carrent-logo.png" alt="CarRent">
+    </a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Navigation principale">
+      <a class="nav-link active" href="#accueil">Accueil</a>
+      <a class="nav-link" href="#voitures">Voitures</a>
+      <a class="nav-link" href="#apropos">À propos</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="button button-small button-blue" href="http://127.0.0.1:8000/connexion.html">Espace Client <span aria-hidden="true">↗</span></a>
+      <a class="button button-small button-outline" href="http://127.0.0.1:8000/admin-login.html">Espace Admin</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-photo" role="img" aria-label="Voiture élégante sur une route de montagne au coucher du soleil"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> La liberté au bout de la route</p>
+        <h1>Louez la voiture<br>de vos <span>rêves.</span></h1>
+        <p class="hero-subtitle">Simple. Rapide. Sécurisé.</p>
+        <p class="hero-copy">Le trajet parfait commence avec la bonne voiture. Choisissez la vôtre et prenez la route en toute sérénité.</p>
+        <a class="button button-blue hero-cta" href="http://127.0.0.1:8000/connexion.html">Trouver ma voiture <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-note"><span><strong>Votre prochaine aventure</strong><small>commence ici</small></span></div>
+      <div class="hero-count"><span>01</span><i></i><span>03</span></div>
+    </section>
+
+    <section class="welcome" aria-label="Choisissez votre espace">
+      <div class="welcome-heading"><span class="section-kicker">BIENVENUE CHEZ CARRENT</span><h2>Comment souhaitez-vous continuer ?</h2><p>Choisissez votre espace pour accéder aux services CarRent.</p></div>
+      <div class="space-grid">
+        <article class="space-card client-card" id="espace-client">
+          <span class="space-icon client-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle class="icon-cutout" cx="12" cy="9" r="3"/><path class="icon-cutout" d="M6.5 18c.7-2.6 2.5-4 5.5-4s4.8 1.4 5.5 4"/></svg></span>
+          <div><span class="card-kicker">VOUS VOULEZ PARTIR ?</span><h3>Espace Client</h3><p>Découvrez nos voitures et réservez celle qui vous correspond.</p></div>
+          <a href="http://127.0.0.1:8000/connexion.html" class="button button-blue card-button">Se connecter <span aria-hidden="true">→</span></a>
+          <span class="card-number">01</span>
+        </article>
+        <article class="space-card admin-card" id="espace-admin">
+          <span class="space-icon admin-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 20 5v6c0 5.2-3.5 9-8 11-4.5-2-8-5.8-8-11V5l8-3Z"/><path class="icon-cutout" d="m8.5 12 2.2 2.2 4.8-5"/></svg></span>
+          <div><span class="card-kicker">ACCÈS RÉSERVÉ</span><h3>Espace Admin</h3><p>Gérez les véhicules, les réservations et votre activité.</p></div>
+          <a class="button button-dark card-button" href="http://127.0.0.1:8000/admin-login.html">Accéder à l’espace <span aria-hidden="true">→</span></a>
+          <span class="card-number">02</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="cars-section" id="voitures">
+      <div class="section-heading"><div><span class="section-kicker">UNE VOITURE POUR CHAQUE TRAJET</span><h2>Choisissez votre prochaine escapade.</h2></div><a class="fleet-link" href="http://127.0.0.1:8000/connexion.html">Voir le catalogue <span aria-hidden="true">→</span></a></div>
+      <div class="car-preview-grid">
+        <article class="car-preview"><div class="car-art"><img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Voiture citadine sur une route" loading="lazy"><span class="fleet-tag">VILLE</span></div><div class="car-preview-info"><div><h3>Citadines</h3><p>Agiles et économiques pour vos déplacements en ville.</p></div><a class="fleet-arrow" href="http://127.0.0.1:8000/connexion.html" aria-label="Découvrir les citadines">↗</a></div></article>
+        <article class="car-preview"><div class="car-art"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="SUV prêt pour un voyage" loading="lazy"><span class="fleet-tag">ÉVASION</span></div><div class="car-preview-info"><div><h3 SUV</h3><p>De l’espace et du confort pour prendre la route.</p></div><a class="fleet-arrow" href="http://127.0.0.1:8000/connexion.html" aria-label="Découvrir les SUV">↗</a></div></article>
+        <article class="car-preview"><div class="car-art"><img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Berline moderne" loading="lazy"><span class="fleet-tag">CONFORT</span></div><div class="car-preview-info"><div><h3>Berlines</h3><p>Une conduite confortable pour vos longs trajets.</p></div><a class="fleet-arrow" href="http://127.0.0.1:8000/connexion.html" aria-label="Découvrir les berlines">↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="apropos"><div><span class="section-kicker">À PROPOS D’CARRENT</span><h2>La location, en toute simplicité.</h2><p>CarRent vous accompagne pour trouver le véhicule adapté à vos envies et réserver en toute sérénité.</p></div><a href="https://wa.me/212637512131?text=Bonjour%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20la%20location%20d%E2%80%99une%20voiture%20chez%20CarRent." target="_blank" rel="noopener noreferrer" class="text-link">Nous contacter <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer id="contact"><a class="brand footer-brand" href="#accueil" aria-label="CarRent, accueil"><img class="brand-logo" src="assets/carrent-logo.png" alt="CarRent"></a><p>La route vous appartient.</p><a href="https://wa.me/212637512131?text=Bonjour%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20la%20location%20d%E2%80%99une%20voiture%20chez%20CarRent." target="_blank" rel="noopener noreferrer">WhatsApp : 06 37 51 21 31</a><small>© 2026 CarRent. Tous droits réservés.</small></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

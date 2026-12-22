@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a27">
+  <title>Connexion Admin — CarRent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="auth-page">
+  <header class="admin-topbar"><a class="brand" href="index.html"><img class="brand-logo" src="assets/carrent-logo.png" alt="CarRent"></a><a class="back-home" href="index.html"><span aria-hidden="true">←</span> Retour à l’accueil</a></header>
+  <main class="admin-auth-layout">
+    <section class="admin-visual"><div class="admin-photo"></div><div class="admin-photo-shade"></div><div class="visual-copy"><span class="kicker"><i></i> ACCÈS SÉCURISÉ</span><h1>Espace<br>Administration.</h1><p>Connectez-vous pour gérer l’activité CarRent.</p></div><span class="visual-caption">Réservé aux administrateurs autorisés</span></section>
+    <section class="auth-side"><div class="auth-card"><div class="shield-icon" aria-hidden="true">✓</div><span class="kicker dark-kicker">ESPACE ADMIN</span><h2>Connexion administrateur</h2><p class="intro">Entrez les identifiants de votre compte autorisé.</p><div id="admin-message" class="form-message" role="status" aria-live="polite"></div>
+      <form id="admin-login-form" novalidate><label for="admin-email">Adresse e-mail</label><div class="input-wrap"><span aria-hidden="true">✉</span><input id="admin-email" name="email" type="email" placeholder="admin@exemple.com" autocomplete="username" required></div><label for="admin-password">Mot de passe</label><div class="input-wrap"><span aria-hidden="true">▣</span><input id="admin-password" name="password" type="password" placeholder="Votre mot de passe" autocomplete="current-password" required><button class="reveal-button" type="button" aria-label="Afficher le mot de passe">◉</button></div><button class="submit-button" type="submit">Se connecter <span aria-hidden="true">→</span></button></form>
+      <div class="security-note"><span>●</span><div><strong>Accès contrôlé</strong><p>Les comptes sont créés uniquement par le responsable du serveur. L’inscription publique est désactivée.</p></div></div><p class="access-help">Besoin d’un compte ou de réinitialiser un mot de passe ? Contactez le responsable du serveur.</p>
+    </div><footer class="auth-footer">© 2026 CarRent <span>•</span> Accès privé</footer></section>
+  </main>
+  <script src="admin-auth.js"></script>
+</body>
+</html>

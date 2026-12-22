@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a28">
+  <title>Espace Client — CarRent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <header class="auth-topbar">
+    <a class="brand" href="index.html" aria-label="CarRent, accueil"><img class="brand-logo" src="assets/carrent-logo.png" alt="CarRent"></a>
+    <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Retour à l’accueil</a>
+  </header>
+  <main class="auth-layout">
+    <section class="auth-visual" aria-label="Bienvenue chez CarRent">
+      <div class="visual-photo"></div><div class="visual-shade"></div>
+      <a class="back-mobile" href="index.html">← Accueil</a>
+      <div class="visual-copy"><span class="visual-kicker"><i></i> ESPACE CLIENT</span><h1>La route vous<br>appartient.</h1><p>Connectez-vous pour préparer votre prochain trajet en toute simplicité.</p></div>
+      <div class="visual-foot">Votre prochaine aventure commence ici.</div>
+    </section>
+    <section class="auth-side">
+      <div class="auth-card">
+        <div class="mini-brand">CARRENT</div>
+        <div class="auth-heading"><span class="section-kicker">VOTRE ESPACE PERSONNEL</span><h2 id="form-title">Bon retour !</h2><p id="form-subtitle">Connectez-vous à votre compte pour continuer.</p></div>
+        <div class="mode-tabs" id="mode-tabs" role="tablist" aria-label="Choisir une action"><button class="mode-tab selected" type="button" data-view="login" role="tab" aria-selected="true">Connexion</button><button class="mode-tab" type="button" data-view="register" role="tab" aria-selected="false">Créer un compte</button></div>
+        <div class="demo-note"><span aria-hidden="true">ⓘ</span><span>Vos informations de compte et réservations sont enregistrées dans la base CarRent.</span></div>
+        <div class="form-message" id="form-message" role="status" aria-live="polite"></div>
+
+        <form id="login-form" class="auth-form" novalidate>
+          <label for="login-email">Adresse e-mail</label>
+          <div class="input-wrap"><span class="input-icon" aria-hidden="true">✉</span><input id="login-email" name="email" type="email" placeholder="exemple@email.com" autocomplete="email" required></div>
+          <div class="label-row"><label for="login-password">Mot de passe</label><button class="text-button" type="button" data-view="forgot">Mot de passe oublié ?</button></div>
+          <div class="input-wrap"><span class="input-icon" aria-hidden="true">▣</span><input id="login-password" name="password" type="password" placeholder="Entrez votre mot de passe" autocomplete="current-password" required><button class="show-password" type="button" aria-label="Afficher le mot de passe">◉</button></div>
+          <button class="submit-button" type="submit">Se connecter <span aria-hidden="true">→</span></button>
+          <p class="switch-copy">Vous n’avez pas encore de compte ? <button class="text-button strong" type="button" data-view="register">Créer un compte</button></p>
+        </form>
+
+        <form id="register-form" class="auth-form hidden" novalidate>
+          <label for="register-name">Nom complet</label>
+          <div class="input-wrap"><span class="input-icon" aria-hidden="true">♙</span><input id="register-name" name="name" type="text" placeholder="Votre nom complet" autocomplete="name" required></div>
+          <label for="register-email">Adresse e-mail</label>
+          <div class="input-wrap"><span class="input-icon" aria-hidden="true">✉</span><input id="register-email" name="email" type="email" placeholder="exemple@email.com" autocomplete="email" required></div>
+          <label for="register-password">Mot de passe <span class="label-hint">8 caractères minimum</span></label>
+          <div class="input-wrap"><span class="input-icon" aria-hidden="true">▣</span><input id="register-password" name="password" type="password" placeholder="Choisissez un mot de passe" autocomplete="new-password" required><button class="show-password" type="button" aria-label="Afficher le mot de passe">◉</button></div>
+          <button class="submit-button" type="submit">Créer mon compte <span aria-hidden="true">→</span></button>
+          <p class="switch-copy">Vous avez déjà un compte ? <button class="text-button strong" type="button" data-view="login">Se connecter</button></p>
+        </form>
+
+        <div id="forgot-form" class="auth-form hidden">
+          <button class="inline-back" type="button" data-view="login">← Retour à la connexion</button>
+          <div class="reset-help">Pour protéger votre compte, contactez le responsable CarRent afin de réinitialiser votre mot de passe. La récupération par e-mail sera ajoutée avec le service d’envoi.</div>
+        </div>
+        <div class="secure-note"><span aria-hidden="true">✓</span> Un espace pensé pour vos déplacements</div>
+      </div>
+      <footer class="auth-footer">© 2026 CarRent <span>•</span> La route vous appartient.</footer>
+    </section>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>
